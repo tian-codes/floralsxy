@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-// A coloured circle that follows the mouse, in the current accent colour.
+// A flower that follows the mouse, in the current accent colour.
 // Moves by setting styles directly, so React doesn't re-render on every mouse move.
 export default function Cursor() {
   const outerRef = useRef<HTMLDivElement>(null);
@@ -19,7 +19,7 @@ export default function Cursor() {
       outer.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
       // Grow over things you can click.
       const clickable = (e.target as Element).closest("a, button");
-      blob.style.scale = clickable ? "1.75" : "1";
+      blob.style.scale = clickable ? "1.25" : "1";
     };
     const onLeave = () => {
       outer.style.opacity = "0";
@@ -39,9 +39,11 @@ export default function Cursor() {
       aria-hidden
       className="pointer-events-none fixed top-0 left-0 z-[100] opacity-0 pointer-coarse:hidden"
     >
+      {/* The flower PNG is used as a mask, so its shape is filled with the accent colour. */}
       <div
         ref={blobRef}
-        className="-mt-1.5 -ml-1.5 size-3 rounded-full bg-accent blur-[2px] transition-[background-color,scale] duration-300"
+        style={{ maskImage: 'url("/works/cursor%20flower.png")' }}
+        className="cursor-flower -mt-3 -ml-[11px] h-6 w-[22px] bg-accent transition-[background-color,scale] duration-300"
       />
     </div>
   );

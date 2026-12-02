@@ -85,7 +85,7 @@ export default function WorkCard({ work }: { work: Work }) {
         className={`group relative block aspect-square w-full ${phase === "closed" ? "" : "invisible"}`}
       >
         <Image src={work.image} alt={work.caption} fill sizes="33vw" className="object-cover" />
-        <span className="absolute inset-0 flex items-center justify-center bg-white/0 opacity-0 transition duration-300 group-hover:bg-white/40 group-hover:opacity-100">
+        <span className="absolute inset-0 flex items-center justify-center text-accent bg-white/0 opacity-0 transition duration-300 group-hover:bg-white/40 group-hover:opacity-100">
           learn more
         </span>
       </button>

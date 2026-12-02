@@ -2,7 +2,7 @@
 
 /* Accent colour: starts as peach, then follows the last clicked work (see lib/accent.ts). */
 :root {
-  --accent: #000000;
+  --accent: #5d5b59;
 }
 
 @theme inline {
@@ -17,7 +17,19 @@ body {
   font-family: Helvetica, Arial, sans-serif;
 }
 
-/* With a mouse, the blob (components/Cursor.tsx) replaces the normal cursor. */
+/* The cursor flower (components/Cursor.tsx). The PNG is only used as a mask,
+   so the flower takes the element's background colour (the accent).
+   The mask image itself is set inline in Cursor.tsx (the bundler drops a
+   url() to a /public file here).
+   The PNG has empty space around the flower; the size and position below
+   crop to the flower itself (it spans x 99-707, y 208-862 of 896x1020). */
+.cursor-flower {
+  mask-repeat: no-repeat;
+  mask-size: 147.4% 156%;
+  mask-position: 34.4% 56.8%;
+}
+
+/* With a mouse, the flower (components/Cursor.tsx) replaces the normal cursor. */
 @media (pointer: fine) {
   body,
   body * {
