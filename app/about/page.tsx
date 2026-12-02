@@ -6,10 +6,12 @@ export default function AboutPage() {
       <br />
       <br />
       I am currently a computer science student who enjoys making florals for friends in her 
-      spare time and utilising that <em>‘floral arrangement’</em> breadth class she took on exchange.
+      spare time and utilising that <em>‘floral arrangement’</em> breadth class I took on exchange.
       <br />
       <br />
-      contact me! <a href="mailto:tianmiao04@gmail.com">tianmiao04@gmail.com</a>
+      <span className="text-accent">
+        contact me! <a href="mailto:tianmiao04@gmail.com">tianmiao04@gmail.com</a>
+      </span>
     </p>
   );
 }

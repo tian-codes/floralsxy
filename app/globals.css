@@ -1,13 +1,26 @@
 @import "tailwindcss";
 
+/* Accent colour: starts as peach, then follows the last clicked work (see lib/accent.ts). */
+:root {
+  --accent: #000000;
+}
+
 @theme inline {
-  --font-sans: Arial, Helvetica, sans-serif;
+  --font-sans: Helvetica, Arial, sans-serif;
+  --color-accent: var(--accent);
+  --color-peach: #ffb38a;
 }
 
 body {
   background: #ffffff;
   color: #000000;
-  font-family: Arial, Helvetica, sans-serif;
-  cursor: url("/works/placeholder-4.svg") 4 4, auto;
+  font-family: Helvetica, Arial, sans-serif;
 }
 
+/* With a mouse, the blob (components/Cursor.tsx) replaces the normal cursor. */
+@media (pointer: fine) {
+  body,
+  body * {
+    cursor: none;
+  }
+}

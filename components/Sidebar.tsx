@@ -18,7 +18,11 @@ export default function Sidebar() {
           <li key={href}>
             <Link
               href={href}
-              className={pathname === href ? "underline" : "hover:underline"}
+              className={
+                pathname === href
+                  ? "text-accent transition-colors duration-300"
+                  : ""
+              }
             >
               {label}
             </Link>

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import type { Work } from "@/content/works";
+import { setAccent } from "@/lib/accent";
 
 // closed -> opening -> open -> closing -> closed
 type Phase = "closed" | "opening" | "open" | "closing";
@@ -34,6 +35,7 @@ export default function WorkCard({ work }: { work: Work }) {
   }
 
   function open() {
+    setAccent(work.color);
     setGeometry(measure());
     setPhase("opening");
   }
