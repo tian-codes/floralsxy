@@ -8,4 +8,6 @@ body {
   background: #ffffff;
   color: #000000;
   font-family: Arial, Helvetica, sans-serif;
+  cursor: url("/works/placeholder-4.svg") 4 4, auto;
 }
+

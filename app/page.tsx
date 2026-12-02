@@ -1,4 +1,4 @@
-import Image from "next/image";
+import WorkCard from "@/components/WorkCard";
 import { works } from "@/content/works";
 
 export default function WorksPage() {
@@ -6,15 +6,7 @@ export default function WorksPage() {
     <div className="grid grid-cols-3 gap-6">
       {works.map((work) => (
         <figure key={work.image}>
-          <div className="relative aspect-square">
-            <Image
-              src={work.image}
-              alt={work.caption}
-              fill
-              sizes="33vw"
-              className="object-cover"
-            />
-          </div>
+          <WorkCard work={work} />
           <figcaption className="mt-2 truncate text-center text-sm">{work.caption}</figcaption>
         </figure>
       ))}
