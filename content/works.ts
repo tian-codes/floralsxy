@@ -10,10 +10,11 @@ export type Work = {
 // Images live in public/works/.
 export const works: Work[] = [
   {
-    image: "/works/placeholder-4.svg",
+    image: "/works/031226.jpg",
     color: "#ffb38a",
-    caption: "(x)",
-    description: "Placeholder description. Write a few sentences about this arrangement here.",
+    caption: "(031226)",
+    description: "wrapping study",
+    materials: "pink roses",
   },
   {
     image: "/works/160426.jpg",
